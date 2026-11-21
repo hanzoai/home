@@ -1,5 +1,7 @@
 # @hanzo/home
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/home&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/home&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/home&ref=main&action=deploy)
+
 A forkable personal homepage template with stats dashboard, social integrations, and client-side SQL queries.
 
 Built with Next.js, @hanzo/stats, and @hanzo/ui.

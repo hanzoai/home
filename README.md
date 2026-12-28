@@ -195,7 +195,7 @@ jobs:
 
 ## License
 
-Apache-2.0 © Hanzo AI, Inc.
+MIT OR Apache-2.0 © Hanzo AI, Inc.
 
 ---
 

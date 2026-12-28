@@ -66,7 +66,7 @@ export const config = {
   // Footer
   footer: {
     copyright: `© ${new Date().getFullYear()} Your Name`,
-    license: 'BSD-3-Clause',
+    license: 'Apache-2.0',
     showStarFork: true,
     repoUrl: 'https://github.com/your-username/home',
   },

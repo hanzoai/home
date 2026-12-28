@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Personal homepage template with stats dashboard - fork and customize",
-  "license": "BSD-3-Clause",
+  "license": "Apache-2.0",
   "author": "Hanzo AI, Inc.",
   "repository": {
     "type": "git",

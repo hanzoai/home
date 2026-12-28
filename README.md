@@ -195,7 +195,7 @@ jobs:
 
 ## License
 
-BSD-3-Clause © Hanzo AI, Inc.
+Apache-2.0 © Hanzo AI, Inc.
 
 ---
 
